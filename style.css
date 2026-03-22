@@ -1,0 +1,22 @@
+body {
+    overflow: hidden;
+    margin: 0;
+
+}
+
+.footer {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: rgb(17, 234, 151);
+    background-color: aqua;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+}
+
+.footer span {
+    color: #ed1628;
+    font-weight: bold;
+    background-color: aqua;
+}
